@@ -43,7 +43,11 @@ function start(){
   function drawerSide(x,sign){let p=P['Cajon Laterales'],g=add('lateral-cajon',new THREE.BoxGeometry(T,130,350),[x,drawerY,drawerZ],[sign*95,0,0],true);for(const o of p.operations){if(o.type==='Vertical Hole')mark(g,[-sign*(T/2+.9),65-o.y,175-o.x],o.diameter,'x',false);else if(o.type==='Horizontal Hole')mark(g,[0,65-o.y,175-o.x],o.diameter,'z');else if(o.type==='Vertical Line')slot(g,[-sign*(T/2+.8),65-o.y1,0],[1.6,o.width,350]);}return g;}
   drawerSide(-160.05,-1);drawerSide(160.05,1);
   function drawerCross(type,name,z,away){let p=P[name],cy=drawerY+(name==='Cajon Contra Frente'?-5:0),g=add(type,new THREE.BoxGeometry(p.length,p.width,T),[0,cy,z],away,true);for(const o of p.operations){if(o.type==='Vertical Hole'||o.type==='Back Vertical Hole'){const sign=o.type==='Vertical Hole'?1:-1;mark(g,[-p.length/2+o.x,p.width/2-o.y,sign*(T/2+.9)],o.diameter,'z',false);}else if(o.type==='Horizontal Hole')mark(g,[-p.length/2+o.x,p.width/2-o.y,0],o.diameter,'x');else if(o.type==='Vertical Line')slot(g,[0,p.width/2-o.y1,T/2+.8],[p.length,o.width,1.6]);}return g;}
-  drawerCross('fondo-cajon','Cajon Fondo',-159.25,[0,0,20]);drawerCross('contra-frente-cajon','Cajon Contra Frente',172.25,[0,0,100]);
+  drawerCross('fondo-cajon','Cajon Fondo',-159.25,[0,0,20]);
+  const contra=drawerCross('contra-frente-cajon','Cajon Contra Frente',172.25,[0,0,100]);
+  // La ranura de la base mira al interior del cajón; girar la pieza completa
+  // mantiene vinculadas las perforaciones y la ranura a la misma geometría.
+  contra.rotation.y=Math.PI;
   add('base-cajon',new THREE.BoxGeometry(312.6,5,322),[0,drawerY-55,drawerZ],[0,-85,0],true);
   function drawerFrontGeometry(){let s=new THREE.Shape();s.moveTo(-180,-85);s.lineTo(180,-85);s.lineTo(180,85);s.lineTo(90.5,85);s.lineTo(65.5,54);s.lineTo(-65.5,54);s.lineTo(-90.5,85);s.lineTo(-180,85);s.closePath();let g=new THREE.ExtrudeGeometry(s,{depth:T,bevelEnabled:false});g.translate(0,0,-T/2);return g;}
   let front=add('frente-cajon',drawerFrontGeometry(),[0,436.5,190.75],[0,0,140],true);for(const o of P['Cajon Frente'].operations)if(o.type==='Vertical Hole')mark(front,[-180+o.x,85-o.y,-T/2-.9],o.diameter,'z');
