@@ -16,6 +16,7 @@ export const catalog = {
       ,"esc-reg-caj-vert": { name: "Esc Reg Caj Vert", description: "Mueble regulable con dos cajones verticales", status: "Borrador", title: "Esc Reg Caj Vert" }
       ,"esc-reg-caj-horiz": { name: "Esc Reg Caj Horiz", description: "Escritorio regulable con dos cajones horizontales", status: "Borrador", title: "Esc Reg Caj Horiz" }
       ,"esc-reg-librero": { name: "Esc Reg Librero", description: "Librero angosto de tres niveles", status: "Disponible", title: "Esc Reg Librero" }
+      ,"mesa-de-luz-emi": { name: "Mesa de Luz Emi", description: "Mesa de luz con cajón y espacio inferior", status: "Disponible", title: "Mesa de Luz Emi" }
     }
   }
 };

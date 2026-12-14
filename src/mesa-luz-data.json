@@ -1,0 +1,936 @@
+{
+  "programs": {
+    "base": {
+      "length": 364.0,
+      "width": 376.0,
+      "thickness": 18.5,
+      "operations": [
+        {
+          "type": "Vertical Line",
+          "depth": 5.0,
+          "width": 4.0,
+          "x1": 0.0,
+          "y1": 361.75,
+          "x2": 364.0,
+          "y2": 361.75
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 76.0,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 276.0,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 364.0,
+          "y": 76.0,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 1.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 364.0,
+          "y": 276.0,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 1.0
+        },
+        {
+          "type": "Back Vertical Hole",
+          "x": 34.0,
+          "y": 176.0,
+          "diameter": 15.0,
+          "depth": 13.3
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 176.0,
+          "diameter": 8.0,
+          "depth": 30.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Back Vertical Hole",
+          "x": 330.0,
+          "y": 176.0,
+          "diameter": 15.0,
+          "depth": 13.3
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 364.0,
+          "y": 176.0,
+          "diameter": 8.0,
+          "depth": 30.0,
+          "quadrant": 1.0
+        }
+      ]
+    },
+    "Cajon Contra Frente": {
+      "length": 301.6,
+      "width": 120.0,
+      "thickness": 18.5,
+      "operations": [
+        {
+          "type": "Vertical Line",
+          "depth": 5.0,
+          "width": 4.0,
+          "x1": 0.0,
+          "y1": 110.0,
+          "x2": 303.6,
+          "y2": 110.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 22.5,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 87.5,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 301.6,
+          "y": 22.5,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 1.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 301.6,
+          "y": 87.5,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 1.0
+        },
+        {
+          "type": "Back Vertical Hole",
+          "x": 34.0,
+          "y": 55.0,
+          "diameter": 15.0,
+          "depth": 13.3
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 55.0,
+          "diameter": 8.0,
+          "depth": 30.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Back Vertical Hole",
+          "x": 267.6,
+          "y": 55.0,
+          "diameter": 15.0,
+          "depth": 13.3
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 301.6,
+          "y": 55.0,
+          "diameter": 8.0,
+          "depth": 30.0,
+          "quadrant": 1.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 64.15,
+          "y": 22.5,
+          "diameter": 8.0,
+          "depth": 9.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 237.45000000000002,
+          "y": 22.5,
+          "diameter": 8.0,
+          "depth": 9.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 150.8,
+          "y": 87.5,
+          "diameter": 8.0,
+          "depth": 9.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 64.15,
+          "y": 22.5,
+          "diameter": 5.0,
+          "depth": 19.5
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 237.45000000000002,
+          "y": 22.5,
+          "diameter": 5.0,
+          "depth": 19.5
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 150.8,
+          "y": 87.5,
+          "diameter": 5.0,
+          "depth": 19.5
+        }
+      ]
+    },
+    "Cajon Fondo": {
+      "length": 301.6,
+      "width": 130.0,
+      "thickness": 18.5,
+      "operations": [
+        {
+          "type": "Vertical Line",
+          "depth": 5.0,
+          "width": 4.0,
+          "x1": 0.0,
+          "y1": 120.0,
+          "x2": 303.6,
+          "y2": 120.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 32.5,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 97.5,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 301.6,
+          "y": 32.5,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 1.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 301.6,
+          "y": 97.5,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 1.0
+        },
+        {
+          "type": "Back Vertical Hole",
+          "x": 34.0,
+          "y": 65.0,
+          "diameter": 15.0,
+          "depth": 13.3
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 65.0,
+          "diameter": 8.0,
+          "depth": 30.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Back Vertical Hole",
+          "x": 267.6,
+          "y": 65.0,
+          "diameter": 15.0,
+          "depth": 13.3
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 301.6,
+          "y": 65.0,
+          "diameter": 8.0,
+          "depth": 30.0,
+          "quadrant": 1.0
+        }
+      ]
+    },
+    "Cajon Frente": {
+      "length": 360.0,
+      "width": 170.0,
+      "thickness": 18.5,
+      "operations": [
+        {
+          "type": "Vertical Hole",
+          "x": 93.35,
+          "y": 72.5,
+          "diameter": 4.0,
+          "depth": 0.5
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 266.65,
+          "y": 72.5,
+          "diameter": 4.0,
+          "depth": 0.5
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 180.0,
+          "y": 137.5,
+          "diameter": 4.0,
+          "depth": 0.5
+        },
+        {
+          "type": "Path",
+          "depth": 19.5,
+          "width": 8.0,
+          "vertices": [
+            {
+              "kind": "Point",
+              "x": 89.5,
+              "y": -10.0,
+              "radius": null
+            },
+            {
+              "kind": "Line",
+              "x": 114.5,
+              "y": 31.0,
+              "radius": null
+            },
+            {
+              "kind": "Line",
+              "x": 245.5,
+              "y": 31.0,
+              "radius": null
+            },
+            {
+              "kind": "Line",
+              "x": 270.5,
+              "y": -10.0,
+              "radius": null
+            }
+          ]
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 19.95,
+          "y": 88.75,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 340.05,
+          "y": 88.75,
+          "diameter": 8.0,
+          "depth": 11.0
+        }
+      ]
+    },
+    "Cajon Laterales": {
+      "length": 350.0,
+      "width": 130.0,
+      "thickness": 18.5,
+      "operations": [
+        {
+          "type": "Vertical Hole",
+          "x": 340.75,
+          "y": 32.5,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 340.75,
+          "y": 97.5,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 9.25,
+          "y": 32.5,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 9.25,
+          "y": 97.5,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 340.75,
+          "y": 65.0,
+          "diameter": 5.0,
+          "depth": 10.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 9.25,
+          "y": 65.0,
+          "diameter": 5.0,
+          "depth": 10.0
+        },
+        {
+          "type": "Vertical Line",
+          "depth": 5.0,
+          "width": 4.0,
+          "x1": 0.0,
+          "y1": 120.0,
+          "x2": 350.0,
+          "y2": 120.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 48.75,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 350.0,
+          "y": 48.75,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 1.0
+        }
+      ]
+    },
+    "Frente": {
+      "length": 364.0,
+      "width": 100.0,
+      "thickness": 18.5,
+      "operations": [
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 25.401,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 74.599,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 364.0,
+          "y": 25.401,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 1.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 364.0,
+          "y": 74.599,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 1.0
+        }
+      ]
+    },
+    "Lateral Derecho": {
+      "length": 600.0,
+      "width": 400.0,
+      "thickness": 18.5,
+      "operations": [
+        {
+          "type": "Vertical Line",
+          "depth": 5.0,
+          "width": 4.0,
+          "x1": 0.0,
+          "y1": 385.75,
+          "x2": 600.0,
+          "y2": 385.75
+        },
+        {
+          "type": "Path",
+          "depth": 19.5,
+          "width": 8.0,
+          "vertices": [
+            {
+              "kind": "Point",
+              "x": 604.0,
+              "y": 25.0,
+              "radius": null
+            },
+            {
+              "kind": "Line",
+              "x": 604.0,
+              "y": 18.0,
+              "radius": null
+            },
+            {
+              "kind": "Arc",
+              "x": 582.0,
+              "y": -4.0,
+              "radius": 22.0
+            },
+            {
+              "kind": "Line",
+              "x": 575.0,
+              "y": -4.0,
+              "radius": null
+            }
+          ]
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 70.138,
+          "y": 14.019,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 119.33500000000001,
+          "y": 14.019,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 53.987,
+          "y": 100.0,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 53.987,
+          "y": 300.0,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 530.75,
+          "y": 100.0,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 530.75,
+          "y": 300.0,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 570.0,
+          "y": 390.75,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 53.987,
+          "y": 200.0,
+          "diameter": 5.0,
+          "depth": 10.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 530.75,
+          "y": 200.0,
+          "diameter": 5.0,
+          "depth": 10.0
+        },
+        {
+          "type": "Path",
+          "depth": 19.5,
+          "width": 8.0,
+          "vertices": [
+            {
+              "kind": "Point",
+              "x": -4.0,
+              "y": 39.608,
+              "radius": null
+            },
+            {
+              "kind": "Line",
+              "x": -4.0,
+              "y": 49.608,
+              "radius": null
+            },
+            {
+              "kind": "Arc",
+              "x": 7.0,
+              "y": 68.66,
+              "radius": 22.0
+            },
+            {
+              "kind": "Line",
+              "x": 23.737,
+              "y": 78.323,
+              "radius": null
+            },
+            {
+              "kind": "Arc",
+              "x": 30.737,
+              "y": 90.447,
+              "radius": 14.0
+            },
+            {
+              "kind": "Line",
+              "x": 30.737,
+              "y": 309.553,
+              "radius": null
+            },
+            {
+              "kind": "Arc",
+              "x": 23.737,
+              "y": 321.677,
+              "radius": 14.0
+            },
+            {
+              "kind": "Line",
+              "x": 7.0,
+              "y": 331.34,
+              "radius": null
+            },
+            {
+              "kind": "Arc",
+              "x": -4.0,
+              "y": 350.392,
+              "radius": 22.0
+            },
+            {
+              "kind": "Line",
+              "x": -4.0,
+              "y": 360.392,
+              "radius": null
+            }
+          ]
+        }
+      ]
+    },
+    "Lateral Izquierdo": {
+      "length": 600.0,
+      "width": 400.0,
+      "thickness": 18.5,
+      "operations": [
+        {
+          "type": "Vertical Line",
+          "depth": 5.0,
+          "width": 4.0,
+          "x1": 600.0,
+          "y1": 385.75,
+          "x2": 0.0,
+          "y2": 385.75
+        },
+        {
+          "type": "Path",
+          "depth": 19.5,
+          "width": 8.0,
+          "vertices": [
+            {
+              "kind": "Point",
+              "x": -4.0,
+              "y": 25.0,
+              "radius": null
+            },
+            {
+              "kind": "Line",
+              "x": -4.0,
+              "y": 18.0,
+              "radius": null
+            },
+            {
+              "kind": "Arc",
+              "x": 18.0,
+              "y": -4.0,
+              "radius": 22.0
+            },
+            {
+              "kind": "Line",
+              "x": 25.0,
+              "y": -4.0,
+              "radius": null
+            }
+          ]
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 529.86,
+          "y": 14.02,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 480.66,
+          "y": 14.02,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 546.01,
+          "y": 100.0,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 546.01,
+          "y": 300.0,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 69.25,
+          "y": 100.0,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 69.25,
+          "y": 300.0,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 30.0,
+          "y": 390.75,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 546.01,
+          "y": 200.0,
+          "diameter": 5.0,
+          "depth": 10.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 69.25,
+          "y": 200.0,
+          "diameter": 5.0,
+          "depth": 10.0
+        },
+        {
+          "type": "Path",
+          "depth": 19.5,
+          "width": 8.0,
+          "vertices": [
+            {
+              "kind": "Point",
+              "x": 604.0,
+              "y": 39.61,
+              "radius": null
+            },
+            {
+              "kind": "Line",
+              "x": 604.0,
+              "y": 49.61,
+              "radius": null
+            },
+            {
+              "kind": "Arc",
+              "x": 593.0,
+              "y": 68.66,
+              "radius": 22.0
+            },
+            {
+              "kind": "Line",
+              "x": 576.26,
+              "y": 78.32,
+              "radius": null
+            },
+            {
+              "kind": "Arc",
+              "x": 569.26,
+              "y": 90.45,
+              "radius": 14.0
+            },
+            {
+              "kind": "Line",
+              "x": 569.26,
+              "y": 309.55,
+              "radius": null
+            },
+            {
+              "kind": "Arc",
+              "x": 576.26,
+              "y": 321.68,
+              "radius": 14.0
+            },
+            {
+              "kind": "Line",
+              "x": 593.0,
+              "y": 331.34,
+              "radius": null
+            },
+            {
+              "kind": "Arc",
+              "x": 604.0,
+              "y": 350.39,
+              "radius": 22.0
+            },
+            {
+              "kind": "Line",
+              "x": 604.0,
+              "y": 360.39,
+              "radius": null
+            }
+          ]
+        }
+      ]
+    },
+    "Tapa": {
+      "length": 364.0,
+      "width": 395.0,
+      "thickness": 18.5,
+      "operations": [
+        {
+          "type": "Horizontal Hole",
+          "x": 364.0,
+          "y": 95.0,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 1.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 364.0,
+          "y": 295.0,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 1.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 95.0,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 295.0,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Back Vertical Hole",
+          "x": 182.0,
+          "y": 385.75,
+          "diameter": 8.0,
+          "depth": 11.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 330.0,
+          "y": 195.0,
+          "diameter": 15.0,
+          "depth": 13.3
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 364.0,
+          "y": 195.0,
+          "diameter": 8.0,
+          "depth": 30.0,
+          "quadrant": 1.0
+        },
+        {
+          "type": "Vertical Hole",
+          "x": 34.0,
+          "y": 195.0,
+          "diameter": 15.0,
+          "depth": 13.3
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 195.0,
+          "diameter": 8.0,
+          "depth": 30.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Vertical Line",
+          "depth": 5.0,
+          "width": 4.0,
+          "x1": 0.0,
+          "y1": 380.75,
+          "x2": 364.0,
+          "y2": 380.75
+        }
+      ]
+    },
+    "travesaño": {
+      "length": 364.0,
+      "width": 60.0,
+      "thickness": 18.5,
+      "operations": [
+        {
+          "type": "Horizontal Hole",
+          "x": 0.0,
+          "y": 30.0,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 2.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 364.0,
+          "y": 30.0,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 1.0
+        },
+        {
+          "type": "Horizontal Hole",
+          "x": 182.0,
+          "y": 60.0,
+          "diameter": 8.0,
+          "depth": 22.0,
+          "quadrant": 3.0
+        }
+      ]
+    }
+  }
+}

@@ -1,5 +1,6 @@
 const route = new URLSearchParams(location.search);
-if (route.get('mueble') === 'librero-emi') import('./librero_v2.js');
+if (route.get('mueble') === 'mesa-de-luz-emi') import('./mesa_luz.js');
+else if (route.get('mueble') === 'librero-emi') import('./librero_v2.js');
 else if (route.get('mueble') === 'cama-montessori-emi') import('./cama.js');
 else if (route.get('mueble') === 'juguetero-bajo-x2-emi') import('./juguetero.js');
 else if (route.get('mueble') === 'juguetero-alto') import('./juguetero_alto.js');
